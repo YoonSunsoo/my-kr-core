@@ -1,0 +1,12 @@
+# macOS가 폴더마다 자동으로 만드는 파일
+.DS_Store
+
+# SUSHI 생성물 (FSH에서 언제든 다시 만들 수 있음)
+fsh-generated/
+
+# IG Publisher 생성물·작업 폴더
+output/
+temp/
+template/
+input-cache/
+Requirements-fromNarrative.json

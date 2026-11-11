@@ -1,0 +1,17 @@
+id: my-kr-core
+canonical: https://yoonsunsoo.github.io/my-kr-core
+name: MyKRCore
+title: My KR Core
+description: KR Core 1.0.2を親とした練習用の病院向けCore実装ガイド
+status: draft
+version: 0.1.0
+fhirVersion: 4.0.1
+copyrightYear: 2026+
+releaseLabel: ci-build
+publisher:
+  name: YoonSunsoo
+
+dependencies:
+  hl7.fhir.kr.core: 1.0.2
+  hl7.terminology.r4: 5.3.0
+  hl7.fhir.uv.extensions.r4: 1.0.0
