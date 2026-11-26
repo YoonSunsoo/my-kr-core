@@ -3,7 +3,7 @@ Alias: $allergy-clinical = http://terminology.hl7.org/CodeSystem/allergyintolera
 Alias: $allergy-verification = http://terminology.hl7.org/CodeSystem/allergyintolerance-verification
 
 Instance: allergy-penicillins
-InstanceOf: $KRCoreAllergyIntolerance
+InstanceOf: MyKRCoreAllergyIntolerance
 Usage: #example
 Title: "アレルギー：ペニシリン系抗菌薬"
 Description: "ペニシリン系抗菌薬による発疹"
