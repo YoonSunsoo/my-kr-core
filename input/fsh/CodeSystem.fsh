@@ -23,3 +23,21 @@ Description: "転院の理由"
 * #long-term-care-needed "Long-term care needed" "長期療養が必要なため"
 * #patient-request "Patient or family request" "患者または家族の希望による"
 * #other "Other" "上記以外の理由。具体的な内容は別途記載する"
+
+
+// =============================================
+// 회송서 섹션 코드
+// =============================================
+CodeSystem: TransferSummarySectionCS
+Id: transfer-summary-section
+Title: "Transfer Summary Section"
+Description: "回送書のセクションを区別するコード"
+* ^caseSensitive = true
+* #clinical-course "Clinical course and current status" "入院経過と現在の状態（叙述）"
+* #care-plan "Care plan and requests" "今後の計画・依頼事項・再紹介の基準（叙述）"
+* #diagnoses "Diagnoses" "今回入院の診断"
+* #past-history "Past history" "既往歴"
+* #discharge-medications "Discharge medications" "退院処方"
+* #allergies "Allergies and intolerances" "アレルギー・不耐性"
+* #nursing "Nursing information" "看護情報（体重、転倒リスクなど）"
+* #consent "Consent" "回送への同意"
