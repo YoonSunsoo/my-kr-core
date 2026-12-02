@@ -52,8 +52,9 @@ jobs:
           mkdir -p input-cache
           curl -L --fail --retry 5 --retry-delay 10 -o input-cache/publisher.jar https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
 
+      # HL7公式テンプレート（fhir.base.template）だけを信頼してスクリプト実行を許可する
       - name: Run IG Publisher
-        run: java -jar input-cache/publisher.jar -ig .
+        run: java -jar input-cache/publisher.jar -ig . -trust-template fhir.base.template
 
       - name: Upload site for Pages
         uses: actions/upload-pages-artifact@v4
