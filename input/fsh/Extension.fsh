@@ -6,7 +6,7 @@ Id: transfer-information
 Title: "Transfer Information"
 Description: "転院情報（転院の種類と理由）。Encounterに付ける"
 Context: Encounter
-
+* ^experimental = true
 * extension contains
     type 1..1 and
     typeDetail 0..1 and

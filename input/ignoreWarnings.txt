@@ -1,1 +1,13 @@
 == Suppressed Messages ==
+
+# OID: CDAなどOIDベースの仕組みは使わないため
+%should have an OID assigned%
+
+# 依存パッケージのバージョンは意図的に固定している（KR Core 1.0.2 など）
+The ImplementationGuide uses package %
+
+# テンプレートが生成するページの問題（こちらでは修正できない）
+The html source is not well formed%
+
+# テンプレートが用意している部品のうち使っていないもの
+%is not included anywhere in the produced implementation guide
