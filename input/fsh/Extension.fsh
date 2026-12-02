@@ -34,7 +34,7 @@ Context: Encounter
 Invariant: transfer-type-other-detail
 Description: "転院の種類が other の場合、typeDetail で内容を説明しなければならない"
 Severity: #error
-Expression: "extension('type').value.code = 'other' implies extension('typeDetail').exists()"
+Expression: "extension('type').value.ofType(Coding).where(code = 'other').exists() implies extension('typeDetail').exists()"
 
 Invariant: transfer-reason-other-text
 Description: "転院の理由が other の場合、text で内容を説明しなければならない"

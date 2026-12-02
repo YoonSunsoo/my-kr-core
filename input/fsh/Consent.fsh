@@ -17,8 +17,8 @@ Description: "療養病院への回送について患者本人と長男が同意
 // 동의서를 받은 기관
 * organization = Reference(org-svuh)
 
-// 동의서 양식
-* policy.uri = "https://yoonsunsoo.github.io/my-kr-core/policy/svuh-transfer-consent"
+// 동의서 양식 (병원의 문서라서 가상의 병원 도메인. example.org는 예시용 예약 도메인)
+* policy.uri = "https://svuh.example.org/policy/transfer-consent"
 
 // 동의 내용
 * provision.type = #permit

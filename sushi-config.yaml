@@ -15,3 +15,7 @@ dependencies:
   hl7.fhir.kr.core: 1.0.2
   hl7.terminology.r4: 5.3.0
   hl7.fhir.uv.extensions.r4: 1.0.0
+
+menu:
+  ホーム: index.html
+  成果物一覧: artifacts.html
